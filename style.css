@@ -1,0 +1,36 @@
+body {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: #1a1a2e;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+
+
+}
+
+.ui {
+    display: flex;
+    justify-content: space-between;
+    width: 480px;
+}
+
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(10, 48px);
+    grid-template-rows: repeat(9, 48px);
+    height: 432px;
+    width: 480px;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.5) inset, 0 1px 0 #fff;
+}
+
+.grid div {
+    height: 48px;
+    width: 48px;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background-color: #252542;
+}
